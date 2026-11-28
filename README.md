@@ -1,5 +1,17 @@
 # Metagoofil
 
+## ⚠️ Archiving metagoofil
+
+> **This repository is archived and no longer maintained.**
+
+In July/August 2026, Google changed how search results are returned. The Google search library this project leverages, [googlesearch](https://github.com/MarioVilas/googlesearch), was archived on February 13, 2026. Its [issue tracker](https://github.com/MarioVilas/googlesearch/issues/124) documents problems with search results no longer appearing.
+
+For background:
+
+- [Overview of the changes](https://www.seroundtable.com/google-search-goto-tracking-41957.html)
+- [Technical deep dive](https://www.scrapingbee.com/blog/google-goto-redirect-urls/)
+- [Browser add-on for handling Google’s redirect URLs](https://googlegotourl.com/)
+
 ## Introduction
 
 metagoofil searches Google for specific types of files being publicly hosted on a web site and optionally downloads them
