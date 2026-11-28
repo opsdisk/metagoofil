@@ -6,6 +6,8 @@
 
 In July/August 2026, Google changed how search results are returned. The Google search library this project leverages, [googlesearch](https://github.com/MarioVilas/googlesearch), was archived on February 13, 2026. Its [issue tracker](https://github.com/MarioVilas/googlesearch/issues/124) documents problems with search results no longer appearing.
 
+As a result, this repository was archived on November 28, 2026, and is no longer maintained.
+
 For background:
 
 - [Overview of the changes](https://www.seroundtable.com/google-search-goto-tracking-41957.html)
